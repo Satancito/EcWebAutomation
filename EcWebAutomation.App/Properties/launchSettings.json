@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "EcWebAutomation.App": {
+      "commandName": "Project",
+      "commandLineArgs": "Check"
+    }
+  }
+}

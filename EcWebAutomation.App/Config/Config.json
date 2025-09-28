@@ -1,0 +1,27 @@
+{
+  "Checkers": [
+    {
+      "AssemblyFilename": "EcWebAutomation.Base.dll",
+      "CheckerConfigFilename": "Checkers/LegalImpedimentCheckerConfig.json",
+      "AssemblyCheckerTypeFullName": "EcWebAutomation.Base.Checker.LegalImpedimentChecker",
+      "AssemblyPersonTypeFullName": "EcWebAutomation.Base.Base.LegalImpedimentCheckerPerson",
+      "Enabled": false
+    },
+
+    {
+      "AssemblyFilename": "EcWebAutomation.Base.dll",
+      "CheckerConfigFilename": "Checkers/GovermentEmployeeCheckerConfig.json",
+      "AssemblyCheckerTypeFullName": "EcWebAutomation.Base.Checker.GovermentEmployeeChecker",
+      "AssemblyPersonTypeFullName": "EcWebAutomation.Base.Base.GovermentEmployeeCheckerPerson",
+      "Enabled": false
+    },
+
+    {
+      "AssemblyFilename": "EcWebAutomation.Base.dll",
+      "CheckerConfigFilename": "Checkers/SepsAsoMemberCheckerConfig.json",
+      "AssemblyCheckerTypeFullName": "EcWebAutomation.Base.Checker.SepsAsoMemberChecker",
+      "AssemblyPersonTypeFullName": "EcWebAutomation.Base.Base.SepsAsoMemberCheckerPerson",
+      "Enabled": false
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+﻿Agregar aquí las archivos de configuración de cada checker.
