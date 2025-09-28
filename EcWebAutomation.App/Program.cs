@@ -33,7 +33,7 @@ rootCommand.Options.Add(optionDataFilename);
 rootCommand.Options.Add(optionConfigFilename);
 
 Command checkCommand = new("Check", "Aplica los diferentes checks a los registros del archivo de datos.");
-Command showCommand = new("Show", "Muestra los registros del archivo de datos.");
+//Command showCommand = new("Show", "Muestra los registros del archivo de datos.");
 
 checkCommand.SetAction(async (result) =>
 {
@@ -43,7 +43,7 @@ checkCommand.SetAction(async (result) =>
 });
 
 rootCommand.Subcommands.Add(checkCommand);
-rootCommand.Subcommands.Add(showCommand);
+//rootCommand.Subcommands.Add(showCommand);
 
 int exitCode = await rootCommand.Parse(args).InvokeAsync();
 Console.Write("Presiona Enter para finalizar 🔽 ");

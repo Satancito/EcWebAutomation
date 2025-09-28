@@ -1,6 +1,6 @@
 ﻿Este es el directory por default para leer el archivo de Data.
 
-El nombre del archivo por default es **Data.json**
+El nombre del archivo por default es **Data.json**, debes crearlo y agregar tu información a consultar.
 
 Tiene la siguiente estructura
 
